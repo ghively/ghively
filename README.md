@@ -25,6 +25,6 @@ Every repo below runs on made-up data and needs no accounts or keys.
 - [ops-agent](https://github.com/ghively/ops-agent): a self-hosted operations and knowledge assistant where every change waits for a person to approve it.
 - [infra-kb](https://github.com/ghively/infra-kb): plain questions about infrastructure answered with a source for every line, and stale or conflicting data called out.
 - [mlwiki](https://github.com/ghively/mlwiki): an agent-researched encyclopedia of small AI models and classic ML methods that run locally.
-- [specialist-router](https://github.com/ghively/specialist-router): small local models first and a large model only when a check fails, measured against one large model on cost, speed and accuracy.
+- [specialist-router](https://github.com/ghively/specialist-router): small local models and plain code that fill in the mlwiki catalog by copying sentences from each project's own page, plus a separate demo that chains small models with a large-model fallback.
 - [claude-code-rolloutkit](https://github.com/ghively/claude-code-rolloutkit): the managed settings, guardrail hook, plugin marketplace and monitoring a platform team would use to roll Claude Code out to 200 engineers at a made-up payment processor in PCI DSS scope.
 - [engineering-portfolio](https://github.com/ghively/engineering-portfolio): the source for my portfolio site, built from two plain files.
