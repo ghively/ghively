@@ -15,7 +15,7 @@ CompTIA A+ · CompTIA Network+ · Dell Systems Certified · StorageCraft Enginee
 
 ## Projects
 
-Every repo below runs on made-up data and needs no accounts or keys.
+The demos below run on made-up data and need no accounts or keys. The mlwiki catalog is real research on published projects.
 
 - [hermes-field-engineering-lab](https://github.com/ghively/hermes-field-engineering-lab): a made-up company running Hermes Agent end to end, with pre-ship checks, a mock ops system and evals, all offline.
 - [hermes-runtime-reliability](https://github.com/ghively/hermes-runtime-reliability): real Hermes Agent bugs, each with a failing reproducer, a fix and a regression test.
@@ -25,6 +25,6 @@ Every repo below runs on made-up data and needs no accounts or keys.
 - [ops-agent](https://github.com/ghively/ops-agent): a self-hosted operations and knowledge assistant where every change waits for a person to approve it.
 - [infra-kb](https://github.com/ghively/infra-kb): plain questions about infrastructure answered with a source for every line, and stale or conflicting data called out.
 - [mlwiki](https://github.com/ghively/mlwiki): an agent-researched encyclopedia of small AI models and classic ML methods that run locally.
-- [specialist-router](https://github.com/ghively/specialist-router): small local models and plain code that fill in the mlwiki catalog by copying sentences from each project's own page. Its change-log demo, on made-up data, chains two 3B models on a CPU with Claude Opus as the fallback, and matched Claude Opus doing the whole job (90.3% of tickets right each) at 74% less cost on measured tokens.
+- [specialist-router](https://github.com/ghively/specialist-router): small local models and plain code that fill in the mlwiki catalog by copying sentences from each project's own page. Its change-log demo, on made-up data, chains two 3B models on a CPU with Claude Opus as the fallback. It picked the right ticket 91.3% of the time, against 89.7% for Claude Opus doing the whole job (a tie, and the chain was told the right answer after each change), at an estimated 63% less cost.
 - [claude-code-rolloutkit](https://github.com/ghively/claude-code-rolloutkit): the managed settings, guardrail hook, plugin marketplace and monitoring a platform team would use to roll Claude Code out to 200 engineers at a made-up payment processor in PCI DSS scope.
 - [engineering-portfolio](https://github.com/ghively/engineering-portfolio): the source for my portfolio site, built from two plain files.
